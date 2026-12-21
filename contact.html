@@ -37,36 +37,29 @@
   <div class="wrap">
     <div class="form-split">
       <div>
-        <!-- ============================================================
-             LEAD FORM — TODO BEFORE LAUNCH:
-             Replace action="#" with the live form endpoint
-             (e.g. https://formspree.io/f/XXXXXXX) and keep method="POST".
-             Optionally add a hidden _next field pointing to thanks.html
-             once the endpoint supports redirects.
-             The form currently does not submit anywhere.
-             data-note: placeholder wiring only — no endpoint connected yet.
-             ============================================================ -->
-        <form class="lead-form" action="#" method="POST" data-note="placeholder-action-pending-form-endpoint">
+        <script>var submitted = false;</script>
+        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted){window.location='thanks.html';}"></iframe>
+        <form class="lead-form" action="https://docs.google.com/forms/d/e/1FAIpQLSexZiFXR3QgdtdNdlsotXhSBnKa-h8D0mqql3_gCbcfIsujvQ/formResponse" method="POST" target="hidden_iframe" onsubmit="submitted=true;">
           <h2 style="margin-top:0;">Tell Us About Your Home</h2>
           <div class="field">
             <label for="c-name">Full name</label>
-            <input id="c-name" name="name" type="text" autocomplete="name" required>
+            <input id="c-name" name="entry.1842459278" type="text" autocomplete="name" required>
           </div>
           <div class="field">
             <label for="c-phone">Phone</label>
-            <input id="c-phone" name="phone" type="tel" autocomplete="tel" required>
+            <input id="c-phone" name="entry.344790963" type="tel" autocomplete="tel" required>
           </div>
           <div class="field">
             <label for="c-email">Email</label>
-            <input id="c-email" name="email" type="email" autocomplete="email">
+            <input id="c-email" name="entry.402005825" type="email" autocomplete="email">
           </div>
           <div class="field">
             <label for="c-address">Property address / city</label>
-            <input id="c-address" name="address" type="text" autocomplete="street-address" placeholder="Street address and city, TX" required>
+            <input id="c-address" name="entry.1680772492" type="text" autocomplete="street-address" placeholder="Street address and city, TX" required>
           </div>
           <div class="field">
             <label for="c-service">Service needed</label>
-            <select id="c-service" name="service" required>
+            <select id="c-service" name="entry.591829199" required>
               <option value="">Choose one…</option>
               <option>House leveling</option>
               <option>Pier &amp; beam leveling / re-shimming</option>
@@ -76,7 +69,7 @@
           </div>
           <div class="field">
             <label for="c-message">Message</label>
-            <textarea id="c-message" name="message" placeholder="What are you seeing? Sticking doors, wall cracks, sloping floors, when it started — anything that helps."></textarea>
+            <textarea id="c-message" name="entry.300358027" placeholder="What are you seeing? Sticking doors, wall cracks, sloping floors, when it started — anything that helps."></textarea>
           </div>
           <button class="form-btn" type="submit">Request My Free Inspection</button>
           <p class="form-fine">No spam, no obligation. Your information is used only to connect you with a local leveling specialist about this request.</p>

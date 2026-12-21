@@ -139,35 +139,30 @@
         </ol>
       </div>
       <div>
-        <!-- ============================================================
-             LEAD FORM — TODO BEFORE LAUNCH:
-             Replace action="#" with the live form endpoint
-             (e.g. https://formspree.io/f/XXXXXXX) and keep method="POST".
-             The form currently does not submit anywhere.
-             data-note: placeholder wiring only — no endpoint connected yet.
-             ============================================================ -->
-        <form class="lead-form" action="#" method="POST" data-note="placeholder-action-pending-form-endpoint">
+        <script>var submitted = false;</script>
+        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted){window.location='thanks.html';}"></iframe>
+        <form class="lead-form" action="https://docs.google.com/forms/d/e/1FAIpQLSexZiFXR3QgdtdNdlsotXhSBnKa-h8D0mqql3_gCbcfIsujvQ/formResponse" method="POST" target="hidden_iframe" onsubmit="submitted=true;">
           <h3>Request a Free Inspection</h3>
           <p>Tell us what's going on with your home. A local specialist will call you back.</p>
           <div class="field">
             <label for="f-name">Full name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <input id="f-name" name="entry.1842459278" type="text" autocomplete="name" required>
           </div>
           <div class="field">
             <label for="f-phone">Phone</label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+            <input id="f-phone" name="entry.344790963" type="tel" autocomplete="tel" required>
           </div>
           <div class="field">
             <label for="f-email">Email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email">
+            <input id="f-email" name="entry.402005825" type="email" autocomplete="email">
           </div>
           <div class="field">
             <label for="f-address">Property address / city</label>
-            <input id="f-address" name="address" type="text" autocomplete="street-address" required>
+            <input id="f-address" name="entry.1680772492" type="text" autocomplete="street-address" required>
           </div>
           <div class="field">
             <label for="f-service">Service needed</label>
-            <select id="f-service" name="service" required>
+            <select id="f-service" name="entry.591829199" required>
               <option value="">Choose one…</option>
               <option>House leveling</option>
               <option>Pier &amp; beam leveling / re-shimming</option>
@@ -177,7 +172,7 @@
           </div>
           <div class="field">
             <label for="f-message">What are you seeing?</label>
-            <textarea id="f-message" name="message" placeholder="Sticking doors, cracks, sloping floors — anything you've noticed."></textarea>
+            <textarea id="f-message" name="entry.300358027" placeholder="Sticking doors, cracks, sloping floors — anything you've noticed."></textarea>
           </div>
           <button class="form-btn" type="submit">Request My Free Inspection</button>
           <p class="form-fine">No spam, no obligation. Your information is used only to connect you with a local leveling specialist about this request.</p>
